@@ -1,0 +1,1019 @@
+{
+"isbn": "978-3-032-10738-1",
+"chapters": [
+{
+"n": 1,
+"title": "Introduction and History",
+"page": 1,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 1
+},
+{
+"n": "2",
+"title": "Machine Learning Model",
+"page": 3
+},
+{
+"n": "3",
+"title": "Machine Learning Tasks",
+"page": 4
+},
+{
+"n": "4",
+"title": "Essential Algorithms and Ideas in Statistical Learning",
+"page": 7
+},
+{
+"n": "5",
+"title": "A Brief History of Neural Networks and Deep Learning",
+"page": 17
+},
+{
+"n": "6",
+"title": "Conclusion",
+"page": 26
+},
+{
+"n": "7",
+"title": "Exercises",
+"page": 27
+}
+]
+},
+{
+"n": 2,
+"title": "From Perceptron to Feedforward Neural Networks: Foundations and Early Models",
+"page": 39,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 39
+},
+{
+"n": "2",
+"title": "From Biology to Abstraction",
+"page": 40
+},
+{
+"n": "3",
+"title": "Complementary Models and Historical Perspectives",
+"page": 54
+},
+{
+"n": "4",
+"title": "Universal Approximation Theorem",
+"page": 64
+},
+{
+"n": "5",
+"title": "Conclusion",
+"page": 65
+},
+{
+"n": "6",
+"title": "Exercises",
+"page": 65
+}
+]
+},
+{
+"n": 3,
+"title": "Backpropagation and Optimization in Deep Neural Networks",
+"page": 69,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 69
+},
+{
+"n": "2",
+"title": "Gradient Descent",
+"page": 70
+},
+{
+"n": "3",
+"title": "Backpropagation",
+"page": 74
+},
+{
+"n": "4",
+"title": "Stochastic Gradient Descent",
+"page": 77
+},
+{
+"n": "5",
+"title": "Adaptive Learning Rate",
+"page": 81
+},
+{
+"n": "6",
+"title": "Sharpness-Aware Minimization (SAM)",
+"page": 83
+},
+{
+"n": "7",
+"title": "Convergence Guarantees for Optimization in Over-parameterized Neural Networks",
+"page": 87
+},
+{
+"n": "8",
+"title": "Conclusion",
+"page": 90
+},
+{
+"n": "9",
+"title": "Exercises",
+"page": 90
+}
+]
+},
+{
+"n": 4,
+"title": "Convolutional Neural Networks",
+"page": 95,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 95
+},
+{
+"n": "2",
+"title": "LeNet and Regular CNN",
+"page": 96
+},
+{
+"n": "3",
+"title": "The Stages in a Convolutional Layer",
+"page": 97
+},
+{
+"n": "4",
+"title": "Initialization of the Weights of Neural Network",
+"page": 105
+},
+{
+"n": "5",
+"title": "Important Convolutional Neural Networks",
+"page": 106
+},
+{
+"n": "6",
+"title": "Conclusion",
+"page": 116
+},
+{
+"n": "7",
+"title": "Exercises",
+"page": 116
+}
+]
+},
+{
+"n": 5,
+"title": "Regularization and Overfitting",
+"page": 121,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 121
+},
+{
+"n": "2",
+"title": "Mean Squared Error, Variance, and Bias",
+"page": 122
+},
+{
+"n": "3",
+"title": "Mean Squared Error of the Estimation of Observations",
+"page": 125
+},
+{
+"n": "4",
+"title": "Overfitting, Underfitting, and Generalization",
+"page": 129
+},
+{
+"n": "5",
+"title": "Cross Validation",
+"page": 130
+},
+{
+"n": "6",
+"title": "Regularization",
+"page": 133
+},
+{
+"n": "7",
+"title": "Weight Decay",
+"page": 138
+},
+{
+"n": "8",
+"title": "Noise Injection to Input",
+"page": 138
+},
+{
+"n": "9",
+"title": "Early Stopping",
+"page": 140
+},
+{
+"n": "10",
+"title": "Dropout",
+"page": 142
+},
+{
+"n": "11",
+"title": "Batch Normalization",
+"page": 144
+},
+{
+"n": "12",
+"title": "Conclusion",
+"page": 144
+},
+{
+"n": "13",
+"title": "Proof of Stein\u2019s Lemma",
+"page": 144
+},
+{
+"n": "14",
+"title": "Exercises",
+"page": 145
+}
+]
+},
+{
+"n": 6,
+"title": "Theoretical Foundations of Generalization in Deep Learning",
+"page": 151,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 151
+},
+{
+"n": "2",
+"title": "PAC Learnability in Deep Learning",
+"page": 152
+},
+{
+"n": "3",
+"title": "Error Bounds and Generalization in Neural Networks",
+"page": 156
+},
+{
+"n": "4",
+"title": "Information Bottleneck in Deep Learning",
+"page": 159
+},
+{
+"n": "5",
+"title": "Theoretical Advances in Deep Learning Generalization",
+"page": 166
+},
+{
+"n": "6",
+"title": "Conclusion",
+"page": 169
+},
+{
+"n": "7",
+"title": "Exercises",
+"page": 169
+}
+]
+},
+{
+"n": 7,
+"title": "Boltzmann Machines",
+"page": 175,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 175
+},
+{
+"n": "2",
+"title": "Background",
+"page": 177
+},
+{
+"n": "3",
+"title": "Restricted Boltzmann Machine",
+"page": 180
+},
+{
+"n": "4",
+"title": "Distributions of Visible and Hidden Variables",
+"page": 189
+},
+{
+"n": "5",
+"title": "Conditional Restricted Boltzmann Machine",
+"page": 193
+},
+{
+"n": "6",
+"title": "Deep Belief Network",
+"page": 195
+},
+{
+"n": "7",
+"title": "Conclusion",
+"page": 197
+},
+{
+"n": "8",
+"title": "Exercises",
+"page": 198
+}
+]
+},
+{
+"n": 8,
+"title": "Recurrent Neural Networks and Long Short-Term Memory Networks",
+"page": 205,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 205
+},
+{
+"n": "2",
+"title": "Recurrent Neural Network",
+"page": 206
+},
+{
+"n": "3",
+"title": "Vanishing or Exploding Gradient in Long-Term Dependencies",
+"page": 212
+},
+{
+"n": "4",
+"title": "Long Short-Term Memory Network",
+"page": 215
+},
+{
+"n": "5",
+"title": "Bidirectional RNN and LSTM",
+"page": 223
+},
+{
+"n": "6",
+"title": "Conclusion",
+"page": 225
+},
+{
+"n": "7",
+"title": "Exercises",
+"page": 225
+}
+]
+},
+{
+"n": 9,
+"title": "Attention Mechanism and Transformers",
+"page": 231,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 231
+},
+{
+"n": "2",
+"title": "Attention Mechanism",
+"page": 232
+},
+{
+"n": "3",
+"title": "Transformer",
+"page": 239
+},
+{
+"n": "4",
+"title": "Alternatives and Variants of Transformer",
+"page": 246
+},
+{
+"n": "5",
+"title": "Conclusion",
+"page": 251
+},
+{
+"n": "6",
+"title": "Exercises",
+"page": 251
+}
+]
+},
+{
+"n": 10,
+"title": "State Space Models",
+"page": 259,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 259
+},
+{
+"n": "2",
+"title": "Advantages of SSMs",
+"page": 260
+},
+{
+"n": "3",
+"title": "State Space Model",
+"page": 261
+},
+{
+"n": "4",
+"title": "Structured State Space (S4)",
+"page": 264
+},
+{
+"n": "5",
+"title": "Mamba",
+"page": 266
+},
+{
+"n": "6",
+"title": "TTT Layers: Learning-to-Learn Hidden States",
+"page": 268
+},
+{
+"n": "7",
+"title": "Relation of Attention Mechanism and SSM",
+"page": 268
+},
+{
+"n": "8",
+"title": "Conclusion",
+"page": 270
+},
+{
+"n": "9",
+"title": "Exercises",
+"page": 270
+}
+]
+},
+{
+"n": 11,
+"title": "Large Language Models",
+"page": 273,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 273
+},
+{
+"n": "2",
+"title": "BERT: Bidirectional Encoder Representations from Transformers",
+"page": 274
+},
+{
+"n": "3",
+"title": "GPT: Generative Pre-trained Transformer",
+"page": 277
+},
+{
+"n": "4",
+"title": "T5: Text-to-Text Transfer Transformer",
+"page": 280
+},
+{
+"n": "5",
+"title": "Important Large Language Models",
+"page": 281
+},
+{
+"n": "6",
+"title": "Why Do Large Language Models Work?",
+"page": 284
+},
+{
+"n": "7",
+"title": "Alignment in Large Language Models",
+"page": 284
+},
+{
+"n": "8",
+"title": "Alignment by RLHF",
+"page": 286
+},
+{
+"n": "9",
+"title": "Alignment by DPO",
+"page": 292
+},
+{
+"n": "10",
+"title": "Conclusion",
+"page": 295
+},
+{
+"n": "11",
+"title": "Exercises",
+"page": 295
+}
+]
+},
+{
+"n": 12,
+"title": "Variational Models",
+"page": 303,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 303
+},
+{
+"n": "2",
+"title": "Variational Inference",
+"page": 304
+},
+{
+"n": "3",
+"title": "Variational Autoencoder",
+"page": 308
+},
+{
+"n": "4",
+"title": "Conclusion",
+"page": 316
+},
+{
+"n": "5",
+"title": "Exercises",
+"page": 317
+}
+]
+},
+{
+"n": 13,
+"title": "Generative Moment Matching Networks",
+"page": 321,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 321
+},
+{
+"n": "2",
+"title": "Maximum Mean Discrepancy (Kernel Two-Sample Test)",
+"page": 322
+},
+{
+"n": "3",
+"title": "Generative Moment Matching Network",
+"page": 327
+},
+{
+"n": "4",
+"title": "Conditional Generative Moment Matching Network",
+"page": 328
+},
+{
+"n": "5",
+"title": "Finding the Best Kernel in Generative Moment Matching Network",
+"page": 329
+},
+{
+"n": "6",
+"title": "Conclusion",
+"page": 330
+},
+{
+"n": "7",
+"title": "Exercises",
+"page": 331
+}
+]
+},
+{
+"n": 14,
+"title": "Generative Adversarial Networks",
+"page": 335,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 335
+},
+{
+"n": "2",
+"title": "Generative Adversarial Network (GAN)",
+"page": 336
+},
+{
+"n": "3",
+"title": "Mode Collapse Problem in GAN",
+"page": 345
+},
+{
+"n": "4",
+"title": "Maximum Likelihood Estimation in GAN",
+"page": 351
+},
+{
+"n": "5",
+"title": "Other Variants of GAN",
+"page": 355
+},
+{
+"n": "6",
+"title": "Sampling and Interpolation in GAN",
+"page": 372
+},
+{
+"n": "7",
+"title": "Applications of GAN",
+"page": 374
+},
+{
+"n": "8",
+"title": "Autoencoders Based on Adversarial Learning",
+"page": 380
+},
+{
+"n": "9",
+"title": "Conclusion",
+"page": 385
+},
+{
+"n": "10",
+"title": "Exercises",
+"page": 386
+}
+]
+},
+{
+"n": 15,
+"title": "Diffusion Models",
+"page": 393,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 393
+},
+{
+"n": "2",
+"title": "Denoising Diffusion Probabilistic Model (DDPM)",
+"page": 394
+},
+{
+"n": "3",
+"title": "Modifications to the Original DDPM",
+"page": 406
+},
+{
+"n": "4",
+"title": "Conditional Diffusion Model",
+"page": 408
+},
+{
+"n": "5",
+"title": "Continuous Noise Schedule by Stochastic Differential Equation",
+"page": 409
+},
+{
+"n": "6",
+"title": "Conclusion",
+"page": 410
+},
+{
+"n": "7",
+"title": "Exercises",
+"page": 411
+}
+]
+},
+{
+"n": 16,
+"title": "Deep Metric Learning and Self-supervised Learning",
+"page": 417,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 417
+},
+{
+"n": "2",
+"title": "Reconstruction Autoencoders",
+"page": 418
+},
+{
+"n": "3",
+"title": "Deep Metric Learning by Classification Loss Functions",
+"page": 420
+},
+{
+"n": "4",
+"title": "Deep Metric Learning by Siamese Networks",
+"page": 421
+},
+{
+"n": "5",
+"title": "Deep Metric Learning by Self-supervised Learning",
+"page": 426
+},
+{
+"n": "6",
+"title": "Conclusion",
+"page": 434
+},
+{
+"n": "7",
+"title": "Exercises",
+"page": 435
+}
+]
+},
+{
+"n": 17,
+"title": "Graph Neural Networks",
+"page": 439,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 439
+},
+{
+"n": "2",
+"title": "Graph Fourier Transform",
+"page": 440
+},
+{
+"n": "3",
+"title": "ChebNet",
+"page": 442
+},
+{
+"n": "4",
+"title": "Graph Convolutional Network",
+"page": 444
+},
+{
+"n": "5",
+"title": "More General Frameworks of Graph Convolutional Network",
+"page": 446
+},
+{
+"n": "6",
+"title": "Graph Attention Network",
+"page": 447
+},
+{
+"n": "7",
+"title": "Graph Autoencoder",
+"page": 450
+},
+{
+"n": "8",
+"title": "Conclusion",
+"page": 452
+},
+{
+"n": "9",
+"title": "Exercises",
+"page": 453
+}
+]
+},
+{
+"n": 18,
+"title": "Deep Reinforcement Learning",
+"page": 457,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 457
+},
+{
+"n": "2",
+"title": "Elements of Reinforcement Learning",
+"page": 458
+},
+{
+"n": "3",
+"title": "Markov Decision Process",
+"page": 458
+},
+{
+"n": "4",
+"title": "Bellman Equation",
+"page": 460
+},
+{
+"n": "5",
+"title": "Solving Markov Decision Process",
+"page": 461
+},
+{
+"n": "6",
+"title": "Reinforcement Learning",
+"page": 463
+},
+{
+"n": "7",
+"title": "Temporal Difference Evaluation",
+"page": 464
+},
+{
+"n": "8",
+"title": "Q-Learning",
+"page": 466
+},
+{
+"n": "9",
+"title": "Policy Gradient",
+"page": 473
+},
+{
+"n": "10",
+"title": "AlphaGo: Game of Go by Reinforcement Learning",
+"page": 474
+},
+{
+"n": "11",
+"title": "Conclusion",
+"page": 476
+},
+{
+"n": "12",
+"title": "Exercises",
+"page": 477
+}
+]
+},
+{
+"n": 19,
+"title": "Few-Shot Learning and Meta-Learning",
+"page": 481,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 481
+},
+{
+"n": "2",
+"title": "Data in Few-Shot Learning",
+"page": 482
+},
+{
+"n": "3",
+"title": "Non-episodic Few-Shot Learning",
+"page": 484
+},
+{
+"n": "4",
+"title": "Meta-Learning for Few-Shot Learning",
+"page": 484
+},
+{
+"n": "5",
+"title": "Model-Agnostic Meta-Learning (MAML)",
+"page": 486
+},
+{
+"n": "6",
+"title": "Meta-Learning for Domain Generalization",
+"page": 493
+},
+{
+"n": "7",
+"title": "Conclusion",
+"page": 496
+},
+{
+"n": "8",
+"title": "Exercises",
+"page": 496
+}
+]
+},
+{
+"n": 20,
+"title": "Neural Network Compression and Knowledge Distillation",
+"page": 501,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 501
+},
+{
+"n": "2",
+"title": "Neural Network Compression",
+"page": 502
+},
+{
+"n": "3",
+"title": "Knowledge Distillation",
+"page": 504
+},
+{
+"n": "4",
+"title": "Conclusion",
+"page": 513
+},
+{
+"n": "5",
+"title": "Exercises",
+"page": 513
+}
+]
+},
+{
+"n": 21,
+"title": "Practical Tips in Deep Learning",
+"page": 523,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 523
+},
+{
+"n": "2",
+"title": "Data Collection and Split",
+"page": 524
+},
+{
+"n": "3",
+"title": "Breakdown of Performance",
+"page": 524
+},
+{
+"n": "4",
+"title": "Rules of Thumb for Training Neural Networks",
+"page": 527
+},
+{
+"n": "5",
+"title": "Conclusion",
+"page": 530
+},
+{
+"n": "6",
+"title": "Exercises",
+"page": 531
+}
+]
+},
+{
+"n": 22,
+"title": "Coding Neural Networks for Deep Learning",
+"page": 533,
+"sections": [
+{
+"n": "1",
+"title": "Introduction",
+"page": 533
+},
+{
+"n": "2",
+"title": "Deep Learning Libraries",
+"page": 533
+},
+{
+"n": "3",
+"title": "Sample PyTorch Codes of Neural Networks",
+"page": 537
+},
+{
+"n": "4",
+"title": "Conclusion",
+"page": 553
+},
+{
+"n": "5",
+"title": "Exercises",
+"page": 554
+}
+]
+}
+]
+}
