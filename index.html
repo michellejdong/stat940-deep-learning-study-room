@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<title>STAT 940 Study Room</title>
+<meta name="claude:search" content="A cozy study room for STAT 940 Deep Learning at the University of Waterloo, taught by Ali Ghodsi. Twenty chapters, each with its own pages: the lecture video and slides, written notes with formulas and derivations, interactive boards with missions, Python coding labs that run in the page, a quiz, and the class wiki's exercises as a tracker. A desk by a window with a shelf of cups that fill as you learn, an interactive plot under every equation with sliders, draggable points and three-dimensional surfaces you can turn, Matcha the cup of matcha who keeps you company, a lo-fi radio, day and night themes, a breathing break, points, levels, badges, flashcards and drills. Also called the deep learning study board or STAT 940 notes.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='26' height='26' rx='7' fill='%23c2864f'/%3E%3Crect x='6.5' y='6.5' width='19' height='19' rx='4' fill='%232b2a6e'/%3E%3Ccircle cx='20' cy='12.5' r='4' fill='%23fff4c9'/%3E%3Cpath d='M6.5 22c4-5 8-5 11-2s5 2 8-1v4a2.5 2.5 0 0 1-2.5 2.5h-14A2.5 2.5 0 0 1 6.5 23z' fill='%2362a971'/%3E%3C/svg%3E">
+<script>
+// Set the theme before the first paint so a night reader never sees a bright flash.
+(function () { var r = document.documentElement; try { var s = JSON.parse(localStorage.getItem('stat940-room-v1') || '{}').set || {}, t = s.theme || 'auto'; r.dataset.theme = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light'; r.dataset.size = s.size || 'm'; } catch (e) { r.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; } })();
+</script>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="vendor/katex.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/cozy.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<aside class="side" id="side" aria-label="Chapters and pages"></aside>
+<div class="scrim" id="scrim"></div>
+<div class="app">
+  <header class="top">
+    <button type="button" class="iconbtn" id="menu" aria-label="Open the chapter bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div class="here" id="here"></div>
+    <div class="hud" id="hud"></div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="Main"></nav>
+<div id="toasts" aria-live="polite"></div>
+<noscript><p style="padding:24px">The study room needs JavaScript.</p></noscript>
+<script src="vendor/katex.min.js"></script>
+<script src="data/units.js"></script>
+<script src="data/outputs.js"></script>
+<script src="js/core.js"></script>
+<script src="js/plot.js"></script>
+<script src="js/py.js"></script>
+<script src="js/demos.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/demos-a.js"></script>
+<script src="js/demos-b.js"></script>
+<script src="js/demos-c.js"></script>
+<script src="js/demos-d.js"></script>
+<script src="js/demos-e.js"></script>
+<script src="js/demos-f.js"></script>
+<script src="js/board.js"></script>
+<script src="js/boards-a.js"></script>
+<script src="js/boards-b.js"></script>
+<script src="js/boards-c.js"></script>
+<script src="js/boards-d.js"></script>
+<script src="js/wire.js"></script>
+<script src="js/games.js"></script>
+<script src="js/store.js"></script>
+<script src="js/wiki.js"></script>
+<script src="js/keys.js"></script>
+<script src="js/eqlab.js"></script>
+<script src="js/eqlab-a.js"></script>
+<script src="js/eqlab-b.js"></script>
+<script src="js/eqlab-c.js"></script>
+<script src="js/eqlab-d.js"></script>
+<script src="js/eqlab-e.js"></script>
+<script src="js/eqlab-f.js"></script>
+<script src="js/eqlab-z.js"></script>
+<script src="js/sky.js"></script>
+<script src="js/views.js"></script>
+<script src="js/views2.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/drills.js"></script>
+<script src="js/music.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/room.js"></script>
+<script src="js/pet.js"></script>
+<script>if (!/nostart/.test(location.search)) { App.start(); if (App.files && App.files.scan) App.files.scan(); }</script>
+</body>
+</html>
